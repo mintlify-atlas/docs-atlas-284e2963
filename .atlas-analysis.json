@@ -1,0 +1,46 @@
+{
+  "projectType": "saas",
+  "projectName": "SJSU Purity Test",
+  "projectDescription": "A web app that lets San Jose State University students take a 100-question purity test, calculates a purity score, and displays aggregated community statistics.",
+  "theme": "almond",
+  "primaryColor": "#6c6c6c",
+  "lightColor": "#0c0c0c",
+  "darkColor": "#b3b3b3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Features",
+            "pages": ["features/purity-test", "features/results", "features/statistics"]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": ["self-hosting/setup", "self-hosting/environment-variables", "self-hosting/deployment"]
+          },
+          {
+            "group": "API Reference",
+            "pages": ["api/submit", "api/stats"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "100-question SJSU-specific purity test covering academic, social, and campus life experiences",
+    "Automatic purity score calculation (higher score = fewer experiences = more \"pure\")",
+    "MongoDB-backed result persistence for every submission",
+    "Community statistics page showing average scores and per-question response rates",
+    "One-click result sharing via clipboard",
+    "Responsive, parchment-themed UI built with Next.js and Tailwind CSS"
+  ],
+  "publicApiSurface": [
+    "POST /api/submit — Save a test result (score + answers array) to MongoDB",
+    "GET /api/stats — Retrieve total submissions, average score, and per-question completion percentages"
+  ]
+}
